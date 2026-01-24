@@ -9,10 +9,14 @@
     @include tipografiaCuerpoPeso(3rem,200,normal,"IBM Plex Sans");
     color: $colorBeige;
     @extend %mayuscula;
-    margin-top: 1rem;
+    margin-top: 5rem;
 }
 
 /* ABOUT */
+
+.contenedor-about-header {
+    margin-top: 5rem;
+}
 
 .about-header, .about-main, .about-experience, .about-exhibitions {
     background-color: $colorNegro;

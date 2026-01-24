@@ -21,6 +21,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  margin-top: 5rem;
 }
 
 .index-header-h1 {
@@ -29,7 +30,6 @@
   font-style: normal;
   font-family: "IBM Plex Sans";
   color: #F3EBE0;
-  margin-top: 1rem;
 }
 
 .index-header-h1 span {
@@ -205,10 +205,14 @@ footer ul {
   font-style: normal;
   font-family: "IBM Plex Sans";
   color: #F3EBE0;
-  margin-top: 1rem;
+  margin-top: 5rem;
 }
 
 /* ABOUT */
+.contenedor-about-header {
+  margin-top: 5rem;
+}
+
 .about-header, .about-main, .about-experience, .about-exhibitions {
   background-color: #1E1E1E;
 }
@@ -251,6 +255,12 @@ footer ul {
   font-family: "IBM Plex Sans";
   color: #FFC8C9;
   margin-top: 1rem;
+}
+
+nav {
+  width: 100%;
+  left: 0;
+  right: 0;
 }
 
 .bg-body-tertiary {
