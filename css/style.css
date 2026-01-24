@@ -310,6 +310,10 @@ footer ul {
     display: flex;
     gap: 2rem;
   }
+  .card-nota {
+    width: 33%;
+    height: auto;
+  }
   .contenedor-contacto {
     display: flex;
     align-items: baseline;
